@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Мурлыка и я</title>
+<meta name="description" content="Игра про котика: корми, купай, расчёсывай, играй и укладывай спать"><meta name="theme-color" content="#4a2348"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Мурлыка и я"><meta property="og:description" content="Заботься о пушистом котике"><meta property="og:image" content="icon.png">
+<style>/*CSS*/</style></head><body><canvas id="cv" aria-label="Игровое поле: котик и хозяйка"></canvas>
+<div id="ui" hidden>
+<header id="top"><div id="who"><b id="nm"></b><div id="needs"></div></div><div id="right"><div id="coins" class="st"><i></i><b>0</b></div><button id="bShop" class="rb" aria-label="Наряды"></button><button id="bSnd" class="rb" aria-label="Звук"></button></div></header>
+<div id="hint" role="status"></div><div id="tools"></div><nav id="nav"></nav></div>
+<section id="start"><div class="card"><h1>Мурлыка и я</h1><p>Выбери котёнка</p><div id="coats"></div><label for="inp">Имя котёнка</label><div class="row"><input id="inp" maxlength="14" autocomplete="off" spellcheck="false"><button id="dice" class="rb" aria-label="Другое имя"></button></div><button id="go" class="big">Играть</button></div></section>
+<section id="shop" hidden><div class="card"><header><div id="tabs"></div><button class="rb x" aria-label="Закрыть"></button></header><div id="grid"></div></div></section>
+<section id="over" hidden><div class="card"><h2></h2><p></p><div class="row"><button class="big" id="again">Ещё раз</button><button class="big alt" id="home">Домой</button></div></div></section>
+/*JS*/</body></html>

@@ -1,0 +1,17 @@
+{
+  "name": "murlyka",
+  "version": "1.0.0",
+  "description": "Мурлыка и я: игра про котика",
+  "scripts": {
+    "build": "node build.mjs src/main.js docs/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@fontsource/balsamiq-sans": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "matter-js": "^0.20.0",
+    "playwright": "^1.66.1"
+  },
+  "private": true
+}
